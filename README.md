@@ -1,8 +1,8 @@
 <div align="center">
-  <a href="https://youtu.be/JFiIeXk5bpo">
-    <img src="https://img.youtube.com/vi/JFiIeXk5bpo/0.jpg" alt="AI Job Search Github: This Local AI Agent Applies to Jobs For You! (Claude Code / Antigravity)">
+  <a href="https://youtu.be/siwaas">
+    <img src="https://img.youtube.com/vi/siwaas/0.jpg" alt="AI Job Search Github: This Local AI Agent Applies to Jobs For You! (Antigravity)">
   </a>
-  <h3>📺 <a href="https://youtu.be/JFiIeXk5bpo">Watch the full tutorial on YouTube</a></h3>
+  <h3>📺 <a href="https://youtu.be/siwaas">Watch the full tutorial on YouTube</a></h3>
 </div>
 
 # AI Jobs: Autonomous Career Agent
@@ -11,7 +11,7 @@
 
 ---
 
-## ⚡ What This Is
+## ⚡ What Is This?
 
 An autonomous agent pipeline built for local execution without complex Python dependencies. It turns an intelligent agent into your personal talent scout, resume tailor, and interview coach:
 
@@ -47,12 +47,12 @@ Fill in your target skills, salary floor, and link your draft resume in `inputs/
 - `inputs/draft_resume.md`: Baseline raw resume or past career achievements.
 
 ### 2. Skill Installation
-Connect the workspace to the official agent pipeline specification from [MadsLorentzen/ai-job-search](https://github.com/MadsLorentzen/ai-job-search/blob/master/AGENTS.md) by running this prompt:
+Connect the workspace to the official agent pipeline specification from [sivasubramanians7/JobSearchByAgent](https://github.com/sivasubramanians7/JobSearchByAgent/AGENTS.md) by running this prompt:
 
 ```text
-Connect and configure the official AI Job Search framework from GitHub (https://github.com/MadsLorentzen/ai-job-search):
-1. Ingest the official upstream agent specification: fetch https://raw.githubusercontent.com/MadsLorentzen/ai-job-search/master/AGENTS.md.
-2. Initialize the local agent workspace skill under ".agents/skills/ai-job-search/SKILL.md" linking the official /setup, /scrape, /rank, and /apply command pipeline.
+Connect and configure the official AI Job Search framework from GitHub (https://github.com/sivasubramanians7/JobSearchByAgent):
+1. Ingest the official upstream agent specification: fetch https://raw.githubusercontent.com/sivasubramanians7/JobSearchByAgent/AGENTS.md.
+2. Initialize the local agent workspace skill under ".agents/skills/jobsearchbyagent/SKILL.md" linking the official /setup, /scrape, /rank, and /apply command pipeline.
 3. Activate the skill and confirm registration so commands are immediately executable in chat.
 ```
 
